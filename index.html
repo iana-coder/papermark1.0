@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PaperMark</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div id="sidebar">
+    <label>Colore</label>
+    <input type="color" id="colorPicker">
+    <label>Spessore</label>
+    <input type="range" id="thickness" min="1" max="20">
+  </div>
+
+  <div id="line"></div>
+
+  <div id="tabs">
+    <button onclick="switchScreen('home')">Home</button>
+    <button onclick="switchScreen('info')">Info</button>
+  </div>
+
+  <div id="screenContainer">
+    <div id="home" class="screen">Schermata Home</div>
+    <div id="info" class="screen" style="display:none;">Schermata Info</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
